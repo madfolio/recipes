@@ -22,7 +22,6 @@ export default function WeeklyPlanner({recipes}:{recipes:Recipe[]}) {
   function download() {const url=URL.createObjectURL(new Blob([shoppingText],{type:"text/plain;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="shopping-list.txt";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   return <div className="panel planner">
     <div className="eyebrow">YOUR SATURDAY SESSION</div><h2>Weekly suppers</h2>
-    <p className="muted">Plan one week at a time. This draft stays in this tab, including refreshes. No account or saved meal history.</p>
     <div className="planner-actions"><button className="secondary" onClick={()=>{if(!Object.keys(plan).length&&!extras||window.confirm("Clear this week's meals and shopping list?")){reset();setStatus("");}}}>Start a new week</button></div>
     <div className="day-list">{menu.map(({day,meal,recipe})=><div key={day} className="day" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();const id=e.dataTransfer.getData("text/plain");if(recipes.some(r=>r.id===id))select(day,id);}}>
       <label>{day}<select aria-label={day+" supper"} value={meal?.recipeId??""} onChange={e=>select(day,e.target.value)}>
