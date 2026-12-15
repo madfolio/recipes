@@ -5,6 +5,7 @@
 - A household cookbook and Saturday planning tool, not a household management service.
 - Static GitHub Pages hosting; no backend, accounts, paid API or permanent meal-plan database.
 - Recipes are durable, version-controlled JSON; the paper planning book is the meal history.
+- All additions and changes to recipes require a pull request for the owner's review and manual merge. No direct commits to main or automatic merges.
 - A photo is an input for recipe transcription, not a requirement for recipe illustrations or a photo library.
 - Personal notes, source attribution and the method should be useful both on screen and in a future printed cookbook.
 
@@ -15,8 +16,8 @@
 | Saturday meal planning | Choose Saturday–Friday meals, adjust portions, copy a compact menu to the physical book, reset the temporary draft. | Core |
 | Shopping | Automatically aggregate ingredients across selected meals; scale compatible quantities; flag unknowns; group by supermarket category; cross off cupboard items; copy, download or print remaining items. | Core |
 | Cooking | Open a recipe quickly on a phone/tablet; prominent quantities and method; optional serving adjustment and checkboxes; no planner distractions. | Core |
-| Cooking feedback | Capture tips, comments and what to change; review a suggested revised intro or notes; commit approved feedback to the recipe JSON. Existing quantities/method stay unchanged unless explicitly requested. | Core; ChatGPT/GitHub handoff |
-| Recipe upload | Photograph a recipe or supply text; convert to schema, preserve source and flag uncertainty; review; commit the new recipe and index together; refresh after deployment. No photo is retained by the site. | Core; ChatGPT/GitHub handoff |
+| Cooking feedback | Capture tips, comments and what to change; review a suggested revised intro or notes; submit approved feedback as a pull request to the recipe JSON. Existing quantities/method stay unchanged unless explicitly requested. | Core; ChatGPT/GitHub handoff |
+| Recipe upload | Photograph a recipe or supply text; convert to schema, preserve source and flag uncertainty; review; commit the new recipe and index together on a separate branch and open a pull request; refresh after deployment. No photo is retained by the site. | Core; ChatGPT/GitHub handoff |
 | Printed cookbook | Select recipes by tag, chapter or custom order; generate a consistent title page, table of contents, ingredients, methods, personal introductions, source credits and print-friendly pagination. Export a PDF or printable layout. | Long-term, not an MVP requirement |
 
 ## Data model
@@ -25,7 +26,7 @@ Existing fields stay supported. Optional additions: `notes` (array of personal c
 
 ## Implementation boundaries
 
-The static site can calculate quantities, hold an ephemeral plan and render the recipes. It cannot securely commit to GitHub or perform AI photo transcription without an external service. For the MVP, ChatGPT with connected GitHub access is the editing tool; the site provides copyable instructions and a feedback handoff. There is no GitHub token in the client bundle. Permanent updates should be reviewed before commit and trigger a Pages rebuild. Public hosting means only content appropriate and licensed for publication belongs in the repository.
+The static site can calculate quantities, hold an ephemeral plan and render the recipes. It cannot securely commit to GitHub or perform AI photo transcription without an external service. For the MVP, ChatGPT with connected GitHub access is the editing tool; the site provides copyable instructions and a feedback handoff. There is no GitHub token in the client bundle. Permanent recipe updates must be approved before a branch commit, submitted as a pull request, and manually merged by the owner before triggering a Pages rebuild. Public hosting means only content appropriate and licensed for publication belongs in the repository.
 
 ## Future print export
 
