@@ -10,8 +10,8 @@ export default function Home() {
   const [params, setParams] = useSearchParams();
   const search = params.get("q") ?? "";
   const tag = params.get("tag") ?? "";
-  const [pantry, setPantry] = useState(params.get("pantry") ?? "");
-  const [mode, setMode] = useState<"browse" | "pantry">(params.has("pantry") ? "pantry" : "browse");
+  const pantry = params.get("pantry") ?? "";
+  const mode = params.get("mode") === "pantry" ? "pantry" : "browse";
   const [sort, setSort] = useState("name");
   const [quick, setQuick] = useState(false);
   const tags = useMemo(() => [...new Set(recipes.flatMap(r => r.tags ?? []))].sort(), [recipes]);
@@ -45,28 +45,29 @@ export default function Home() {
         <p>Find an old favourite, make something with what's in the fridge, or plan the week ahead.</p>
         <div className="hero-stats"><span><strong>{recipes.length}</strong> recipes</span><span>Saturday–Friday meal planning</span></div>
       </section>
+      <button className="mobile-planner secondary" onClick={() => document.getElementById("weekly-planner")?.scrollIntoView({behavior:"smooth"})}>Jump to weekly planner ↓</button>
       <div className="workspace">
         <section aria-label="Recipe collection">
           <div className="tabs" aria-label="Search mode">
-            <button aria-pressed={mode === "browse"} onClick={() => { setMode("browse"); changeParam("pantry", ""); }}>Browse recipes</button>
-            <button aria-pressed={mode === "pantry"} onClick={() => { setMode("pantry"); changeParam("pantry", pantry); }}>Use what I have</button>
+            <button aria-pressed={mode === "browse"} onClick={() => { changeParam("mode", ""); }}>Browse recipes</button>
+            <button aria-pressed={mode === "pantry"} onClick={() => { changeParam("mode", "pantry"); }}>Use what I have</button>
           </div>
           <div className="panel filters">
             {mode === "browse" ? <label>Search recipes<input type="search" value={search} onChange={e => changeParam("q", e.target.value)} placeholder="Try lamb, lentils, Thai…" /></label> :
-              <label>Ingredients you have<textarea rows={3} value={pantry} onChange={e => { setPantry(e.target.value); changeParam("pantry", e.target.value); }} placeholder="Pork, beans, celery, peas, onions" /><small>Separate ingredients with commas. Results rank by matched ingredients, not by whether you have everything.</small></label>}
+              <label>Ingredients you have<textarea rows={3} value={pantry} onChange={e => { changeParam("pantry", e.target.value); }} placeholder="Pork, beans, celery, peas, onions" /><small>Separate ingredients with commas. Results rank by matched ingredients, not by whether you have everything.</small></label>}
             <div className="filter-row">
               <label>Tag<select value={tag} onChange={e => changeParam("tag", e.target.value)}><option value="">All tags</option>{tags.map(t => <option key={t}>{t}</option>)}</select></label>
               <label>Sort by<select value={sort} onChange={e => setSort(e.target.value)}><option value="name">Name A–Z</option><option value="time">Shortest time</option></select></label>
               <label className="check-inline"><input type="checkbox" checked={quick} onChange={e => setQuick(e.target.checked)} /> 30 min or less</label>
             </div>
-            <button className="text-button" onClick={() => { setParams({}, { replace:true }); setPantry(""); setQuick(false); setSort("name"); }}>Clear filters</button>
+            <button className="text-button" onClick={() => { setParams(mode === "pantry" ? {mode:"pantry"} : {}, { replace:true }); setQuick(false); setSort("name"); }}>Clear filters</button>
           </div>
           <div className="results-heading"><h2>{mode === "pantry" ? "Ingredient matches" : "All recipes"}</h2><span aria-live="polite">{loading ? "Loading…" : results.length + " found"}</span></div>
           {error && <p role="alert" className="notice">{error}</p>}
           {!loading && !results.length && <p className="panel">No matching recipes. Try fewer filters or different ingredients.</p>}
           <div className="recipe-grid">{results.map(({recipe, matched}) => <RecipeCard key={recipe.id} recipe={recipe} matched={mode === "pantry" && terms.length ? matched : undefined} pantryCount={terms.length} />)}</div>
         </section>
-        <aside><WeeklyPlanner recipes={recipes} /></aside>
+        <aside id="weekly-planner"><WeeklyPlanner recipes={recipes} /></aside>
       </div>
     </main>
   );

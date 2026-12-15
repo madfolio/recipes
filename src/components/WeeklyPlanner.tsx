@@ -35,9 +35,10 @@ function WeekEditor({week,current,recipes,changeWeek}:{week:string;current:strin
   const missing = DAYS.filter(({key}) => plan[key] && !recipes.some(r=>r.id===plan[key])).length;
   const locked = past || loading || saving || Boolean(error);
   const text = ["Shopping list · Week of "+week,...items.map(([,i])=>"- "+[displayAmount(i.amount),i.unit,i.name].filter(Boolean).join(" "))].join("\n");
-  function download() {
-    const url = URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));
-    const a = document.createElement("a"); a.href=url; a.download="shopping-list-"+week+".txt"; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+  function download(asJson = false) {
+    const content = asJson ? JSON.stringify({weekStart:week,range:"Sat–Fri",items:items.map(([,item])=>item)},null,2) : text;
+    const url = URL.createObjectURL(new Blob([content],{type:asJson?"application/json":"text/plain;charset=utf-8"}));
+    const a = document.createElement("a"); a.href=url; a.download="shopping-list-"+week+(asJson?".json":".txt"); a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
   return <>
     <div className="week-nav"><button aria-label="Previous week" disabled={saving} onClick={()=>changeWeek(shiftWeekKey(week,-1))}>←</button><strong>Week of {week}</strong><button aria-label="Next week" disabled={saving} onClick={()=>changeWeek(shiftWeekKey(week,1))}>→</button></div>
@@ -54,7 +55,7 @@ function WeekEditor({week,current,recipes,changeWeek}:{week:string;current:strin
     <section className="shopping"><h3>Shopping list</h3><p className="muted">Original recipe quantities; matching names and units combined.</p>
       {missing>0&&<p role="alert" className="notice">{missing} planned meal(s) unavailable. List may be incomplete.</p>}
       {!items.length ? <p className="muted">Choose meals to build your list.</p> : <>
-        <div className="shopping-actions"><button className="secondary" onClick={async()=>{try{await navigator.clipboard.writeText(text);setCopyStatus("Copied");}catch{setCopyStatus("Copy unavailable; use Download.");}}}>Copy</button><button className="secondary" onClick={download}>Download</button><button className="text-button" onClick={()=>setChecked([])}>Uncheck all</button></div>
+        <div className="shopping-actions"><button className="secondary" onClick={async()=>{try{await navigator.clipboard.writeText(text);setCopyStatus("Copied");}catch{setCopyStatus("Copy unavailable; use Download.");}}}>Copy</button><button className="secondary" onClick={()=>download()}>Download</button><button className="secondary" onClick={()=>download(true)}>JSON</button><button className="text-button" onClick={()=>setChecked([])}>Uncheck all</button></div>
         <p role="status" className="muted">{copyStatus}</p>
         <div className="checklist">{items.map(([key,i])=><label key={key} className={checked.includes(key)?"completed":""}><input type="checkbox" checked={checked.includes(key)} onChange={()=>setChecked(v=>v.includes(key)?v.filter(x=>x!==key):[...v,key])}/><span>{[displayAmount(i.amount),i.unit,i.name].filter(Boolean).join(" ")}</span></label>)}</div>
       </>}
