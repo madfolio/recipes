@@ -1,162 +1,68 @@
-﻿import { useMemo, useState } from "react";
-import { Recipe } from "../types/recipe";
-import { useMealPlanner, WeekPlan } from "../hooks/useMealPlanner";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import type { Recipe } from "../types/recipe";
+import { useMealPlanner, type WeekPlan } from "../hooks/useMealPlanner";
 import { getWeekKey, shiftWeekKey, compareWeekKeys } from "../utils/date";
+import { usesPlannerApi } from "../utils/api";
+import { displayAmount } from "../utils/pantry";
 
-type Props = { recipes: Recipe[] };
-
-const DAY_LABELS: Array<{ key: keyof WeekPlan; label: string }> = [
-    { key: "saturday", label: "Sat" },
-    { key: "sunday", label: "Sun" },
-    { key: "monday", label: "Mon" },
-    { key: "tuesday", label: "Tue" },
-    { key: "wednesday", label: "Wed" },
-    { key: "thursday", label: "Thu" },
-    { key: "friday", label: "Fri" }
+const DAYS: {key:keyof WeekPlan;label:string}[] = [
+  {key:"saturday",label:"Saturday"},{key:"sunday",label:"Sunday"},{key:"monday",label:"Monday"},
+  {key:"tuesday",label:"Tuesday"},{key:"wednesday",label:"Wednesday"},{key:"thursday",label:"Thursday"},{key:"friday",label:"Friday"}
 ];
-
-export default function WeeklyPlanner({ recipes }: Props) {
-    const currentWeekKey = useMemo(() => getWeekKey(new Date()), []);
-    const [selectedWeekKey, setSelectedWeekKey] = useState(currentWeekKey);
-
-    const isPastWeek = compareWeekKeys(selectedWeekKey, currentWeekKey) < 0;
-    const { plan, updateDay } = useMealPlanner(selectedWeekKey, !isPastWeek);
-
-    const recipeTitleById = useMemo(() => {
-        const map = new Map<string, string>();
-        for (const r of recipes) map.set(r.id, r.title);
-        return map;
-    }, [recipes]);
-
-    function buildShoppingList() {
-        const byId = new Map(recipes.map((r) => [r.id, r]));
-        const totals = new Map<string, { name: string; unit: string; amount: number }>();
-
-        for (const { key: dayKey } of DAY_LABELS) {
-            const recipeId = plan[dayKey];
-            if (!recipeId) continue;
-
-            const recipe = byId.get(recipeId);
-            if (!recipe) continue;
-
-            for (const ing of recipe.ingredients ?? []) {
-                const name = (ing.name ?? "").trim();
-                const unit = (ing.unit ?? "").trim();
-                const amount = Number(ing.amount ?? 0);
-
-                if (!name) continue;
-
-                const mapKey = `${name.toLowerCase()}|${unit.toLowerCase()}`;
-                const existing = totals.get(mapKey);
-
-                if (existing) {
-                    existing.amount += Number.isFinite(amount) ? amount : 0;
-                } else {
-                    totals.set(mapKey, {
-                        name,
-                        unit,
-                        amount: Number.isFinite(amount) ? amount : 0
-                    });
-                }
-            }
-        }
-
-        const items = Array.from(totals.values()).sort((a, b) =>
-            a.name.localeCompare(b.name)
-        );
-
-        return {
-            weekStart: selectedWeekKey,
-            range: "Sat–Fri",
-            items
-        };
+function shoppingList(plan:WeekPlan, recipes:Recipe[]) {
+  const totals = new Map<string,{name:string;unit:string;amount:number|string|null}>();
+  for (const {key} of DAYS) {
+    const recipe = recipes.find(r => r.id === plan[key]);
+    if (!recipe) continue;
+    for (const i of recipe.ingredients) {
+      const name = i.name.trim(), unit = (i.unit ?? "").trim();
+      const numeric = typeof i.amount === "number" && Number.isFinite(i.amount);
+      const key = name.toLowerCase()+"|"+unit.toLowerCase()+"|"+(numeric ? "number" : String(i.amount));
+      const previous = totals.get(key);
+      if (previous && typeof previous.amount === "number" && typeof i.amount === "number") previous.amount += i.amount;
+      else totals.set(key,{name,unit,amount:i.amount ?? null});
     }
-
-    function downloadJson(filename: string, data: unknown) {
-        const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
-
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = filename;
-        a.click();
-
-        URL.revokeObjectURL(url);
-    }
-
-
-    return (
-        <div className="bg-white rounded-2xl shadow-md p-4 sticky top-4 max-h-[calc(100vh-2rem)] overflow-y-auto">
-            <div className="flex items-center justify-between mb-3">
-                <button
-                    onClick={() => setSelectedWeekKey(shiftWeekKey(selectedWeekKey, -1))}
-                    className="px-2 py-1 rounded hover:bg-neutral-100"
-                    aria-label="Previous week"
-                >
-                    ←
-                </button>
-
-                <div className="text-sm font-semibold">
-                    Week of {selectedWeekKey} (Sat–Fri)
-                </div>
-
-                <button
-                    onClick={() => setSelectedWeekKey(shiftWeekKey(selectedWeekKey, 1))}
-                    className="px-2 py-1 rounded hover:bg-neutral-100"
-                    aria-label="Next week"
-                >
-                    →
-                </button>
-            </div>
-
-            <div className="mb-4">
-                <div className="flex items-center justify-between">
-                    <div className="text-lg font-bold">Supper plan</div>
-                    {isPastWeek && (
-                        <span className="text-xs text-neutral-600 bg-neutral-100 px-2 py-1 rounded-full">
-                            Archived
-                        </span>
-                    )}
-                </div>
-
-                <button
-                    onClick={() => {
-                        const list = buildShoppingList();
-                        downloadJson(`shopping-list-${selectedWeekKey}.json`, list);
-                    }}
-                    className="mt-3 w-full px-3 py-2 rounded-xl border hover:bg-neutral-50 text-sm"
-                >
-                    Export ingredients for this week
-                </button>
-            </div>
-
-
-            <div className="space-y-2">
-                {DAY_LABELS.map(({ key, label }) => (
-                    <div
-                        key={key}
-                        onDragOver={(e) => {
-                            if (!isPastWeek) e.preventDefault();
-                        }}
-                        onDrop={(e) => {
-                            if (isPastWeek) return;
-                            const recipeId = e.dataTransfer.getData("text/plain");
-                            if (recipeId) updateDay(key, recipeId);
-                        }}
-                        className={`border rounded-xl p-3 min-h-[64px] ${isPastWeek ? "bg-neutral-50" : "bg-white"
-                            }`}
-                    >
-                        <div className="text-xs font-semibold text-neutral-600">{label}</div>
-                        <div className="text-sm mt-1">
-                            {plan[key] ? (recipeTitleById.get(plan[key]!) ?? plan[key]) : "—"}
-                        </div>
-                        {!isPastWeek && (
-                            <div className="text-[11px] text-neutral-500 mt-1">
-                            </div>
-                        )}
-                    </div>
-                ))}
-            </div>
-        </div>
-    );
+  }
+  return [...totals.entries()].sort((a,b) => a[1].name.localeCompare(b[1].name));
+}
+function WeekEditor({week,current,recipes,changeWeek}:{week:string;current:string;recipes:Recipe[];changeWeek:(week:string)=>void}) {
+  const past = compareWeekKeys(week,current)<0;
+  const {plan,updateDay,loading,saving,error} = useMealPlanner(week,!past);
+  const [checked,setChecked] = useState<string[]>([]);
+  const [copyStatus,setCopyStatus] = useState("");
+  const items = shoppingList(plan,recipes);
+  const missing = DAYS.filter(({key}) => plan[key] && !recipes.some(r=>r.id===plan[key])).length;
+  const locked = past || loading || saving || Boolean(error);
+  const text = ["Shopping list · Week of "+week,...items.map(([,i])=>"- "+[displayAmount(i.amount),i.unit,i.name].filter(Boolean).join(" "))].join("\n");
+  function download() {
+    const url = URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));
+    const a = document.createElement("a"); a.href=url; a.download="shopping-list-"+week+".txt"; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  return <>
+    <div className="week-nav"><button aria-label="Previous week" disabled={saving} onClick={()=>changeWeek(shiftWeekKey(week,-1))}>←</button><strong>Week of {week}</strong><button aria-label="Next week" disabled={saving} onClick={()=>changeWeek(shiftWeekKey(week,1))}>→</button></div>
+    <div className="planner-status"><button className="text-button" disabled={saving || week===current} onClick={()=>changeWeek(current)}>This week</button><span>{past ? "Archived" : saving ? "Saving…" : loading ? "Loading…" : "Sat–Fri"}</span></div>
+    {error && <p role="alert" className="notice">{error}</p>}
+    <div className="day-list">{DAYS.map(({key,label})=><div key={key} className="day" onDragOver={e=>{if(!locked)e.preventDefault();}} onDrop={e=>{e.preventDefault();const id=e.dataTransfer.getData("text/plain");if(!locked&&recipes.some(r=>r.id===id))void updateDay(key,id);}}>
+      <label>{label}<select aria-label={label+" supper"} disabled={locked} value={plan[key]??""} onChange={e=>void updateDay(key,e.target.value||null)}>
+        <option value="">No meal planned</option>
+        {plan[key] && !recipes.some(r=>r.id===plan[key]) && <option value={plan[key]!}>Unavailable recipe</option>}
+        {[...recipes].sort((a,b)=>a.title.localeCompare(b.title)).map(r=><option key={r.id} value={r.id}>{r.title}</option>)}
+      </select></label>
+      {plan[key]&&recipes.some(r=>r.id===plan[key])&&<Link to={"/recipe/"+plan[key]}>Open recipe →</Link>}
+    </div>)}</div>
+    <section className="shopping"><h3>Shopping list</h3><p className="muted">Original recipe quantities; matching names and units combined.</p>
+      {missing>0&&<p role="alert" className="notice">{missing} planned meal(s) unavailable. List may be incomplete.</p>}
+      {!items.length ? <p className="muted">Choose meals to build your list.</p> : <>
+        <div className="shopping-actions"><button className="secondary" onClick={async()=>{try{await navigator.clipboard.writeText(text);setCopyStatus("Copied");}catch{setCopyStatus("Copy unavailable; use Download.");}}}>Copy</button><button className="secondary" onClick={download}>Download</button><button className="text-button" onClick={()=>setChecked([])}>Uncheck all</button></div>
+        <p role="status" className="muted">{copyStatus}</p>
+        <div className="checklist">{items.map(([key,i])=><label key={key} className={checked.includes(key)?"completed":""}><input type="checkbox" checked={checked.includes(key)} onChange={()=>setChecked(v=>v.includes(key)?v.filter(x=>x!==key):[...v,key])}/><span>{[displayAmount(i.amount),i.unit,i.name].filter(Boolean).join(" ")}</span></label>)}</div>
+      </>}
+    </section>
+  </>;
+}
+export default function WeeklyPlanner({recipes}:{recipes:Recipe[]}) {
+  const current = getWeekKey(new Date());
+  const [week,setWeek] = useState(current);
+  return <div className="panel planner"><div className="eyebrow">PLAN AHEAD</div><h2>Weekly suppers</h2><p className="muted">Choose a recipe for each day or drag one from the collection.</p><p className="muted">{usesPlannerApi?"Saved to the planner server.":"Plans saved on this browser only."}</p><WeekEditor key={week} week={week} current={current} recipes={recipes} changeWeek={setWeek}/></div>;
 }

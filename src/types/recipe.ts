@@ -1,19 +1,17 @@
-
 export interface Ingredient {
   name: string;
-  amount: number;
+  amount: number | string | null;
   unit: string;
 }
-
 export interface Recipe {
   id: string;
   title: string;
   description: string;
   context?: string;
   image?: string;
-  prepTime: number;
-  cookTime: number;
-  servings: number;
+  prepTime: number | null;
+  cookTime: number | null;
+  servings: number | null;
   ingredients: Ingredient[];
   steps: string[];
   tags: string[];
