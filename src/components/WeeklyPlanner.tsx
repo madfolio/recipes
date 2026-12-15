@@ -21,7 +21,7 @@ export default function WeeklyPlanner({recipes}:{recipes:Recipe[]}) {
   async function copy(text:string) {try{await navigator.clipboard.writeText(text);setStatus("Copied to clipboard.");}catch{setStatus("Clipboard unavailable; use Download or Print.");}}
   function download() {const url=URL.createObjectURL(new Blob([shoppingText],{type:"text/plain;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="shopping-list.txt";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   return <div className="panel planner">
-    <div className="eyebrow">YOUR SATURDAY SESSION</div><h2>Weekly suppers</h2>
+    <h2>Weekly suppers</h2>
     <div className="planner-actions"><button className="secondary" onClick={()=>{if(!Object.keys(plan).length&&!extras||window.confirm("Clear this week's meals and shopping list?")){reset();setStatus("");}}}>Start a new week</button></div>
     <div className="day-list">{menu.map(({day,meal,recipe})=><div key={day} className="day" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();const id=e.dataTransfer.getData("text/plain");if(recipes.some(r=>r.id===id))select(day,id);}}>
       <label>{day}<select aria-label={day+" supper"} value={meal?.recipeId??""} onChange={e=>select(day,e.target.value)}>
@@ -35,8 +35,8 @@ export default function WeeklyPlanner({recipes}:{recipes:Recipe[]}) {
     <section id="shopping-list" className="shopping">
       <h3>Shopping list</h3><p className="muted">Quantities update automatically. Cross off anything already in the cupboard. Similar names may need combining by hand; categories are suggestions.</p>
       {missing&&<p role="alert" className="notice">Some planned recipes are unavailable. The list may be incomplete.</p>}
-      <label className="extras-label">Other things to buy<textarea rows={3} value={extras} onChange={e=>setDraft(d=>({...d,extras:e.target.value}))} placeholder={"Milk\nBread\nCoffee"}/><small className="muted">One item per line.</small></label>
-      {!items.length?<p className="muted">Choose meals or add extras to build your list.</p>:<>
+      <label className="extras-label">Other things to buy<textarea rows={3} value={extras} onChange={e=>setDraft(d=>({...d,extras:e.target.value}))} placeholder={"Milk\nBread\nCoffee"}/></label>
+      {items.length>0&&<>
         <p className="muted">{remaining.length} of {items.length} items to buy</p>
         <div className="shopping-actions"><button className="primary-action" onClick={()=>void copy(shoppingText)} disabled={!remaining.length}>Copy shopping list</button><button className="secondary" onClick={download} disabled={!remaining.length}>Download</button><button className="text-button" onClick={()=>setDraft(d=>({...d,checked:{}}))}>Uncheck all</button></div>
         {Array.from(new Set(items.map(i=>i.category))).map(c=><div className="shopping-group" key={c}><h4>{c}</h4><div className="checklist">{items.filter(i=>i.category===c).map(i=>{const ticked=checked[i.key]===shoppingLabel(i);return <label key={i.key} className={ticked?"completed":""}><input type="checkbox" checked={ticked} onChange={()=>setDraft(d=>{const checked={...d.checked};if(ticked)delete checked[i.key];else checked[i.key]=shoppingLabel(i);return {...d,checked};})}/><span>{shoppingLabel(i)}</span></label>;})}</div></div>)}
