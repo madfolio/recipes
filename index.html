@@ -1,13 +1,26 @@
-
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recipes</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saturday kitchen</title>
+</head>
+<body>
+  <div id="root"><main style="font:16px system-ui;max-width:36rem;margin:4rem auto;padding:1rem">
+    <h1>Saturday kitchen</h1><p>Loading your recipe book…</p><p id="startup-help" hidden>The application could not start. Reload this page to fetch the latest version. If this continues, try a private browser tab.</p><button id="startup-reload" hidden onclick="location.reload()">Reload</button>
+    <noscript>JavaScript must be enabled to use the meal planner.</noscript>
+  </main></div>
+  <script>
+    function showStartupHelp() {
+      var help = document.getElementById('startup-help');
+      var reload = document.getElementById('startup-reload');
+      if (help) help.hidden = false;
+      if (reload) reload.hidden = false;
+    }
+    window.addEventListener('error', showStartupHelp, true);
+    window.addEventListener('unhandledrejection', showStartupHelp);
+    setTimeout(showStartupHelp, 10000);
+  </script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
 </html>
