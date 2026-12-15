@@ -1,49 +1,33 @@
-
 import { useEffect, useState } from "react";
-import { Recipe } from "../types/recipe";
+import type { Recipe } from "../types/recipe";
+import { assetUrl } from "../utils/api";
 
 export function useRecipes() {
   const [recipes, setRecipes] = useState<Recipe[]>([]);
-
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
   useEffect(() => {
-    let cancelled = false;
-
+    const controller = new AbortController();
     async function load() {
-      const indexResponse = await fetch("/recipes/index.json");
-      if (!indexResponse.ok) {
-        throw new Error("Unable to load recipe index");
-      }
-
-      const recipeFiles: string[] = await indexResponse.json();
-
-      const loaded = await Promise.all(
-        recipeFiles.map(async (file) => {
-          const recipeResponse = await fetch(`/recipes/${file}`);
-          if (!recipeResponse.ok) {
-            throw new Error(`Unable to load recipe file: ${file}`);
-          }
-
-          return (await recipeResponse.json()) as Recipe;
-        })
-      );
-
-      if (!cancelled) {
-        setRecipes(loaded);
-      }
+      const response = await fetch(assetUrl("recipes/index.json"), { signal: controller.signal });
+      if (!response.ok) throw new Error("Could not load the recipe index.");
+      const files: string[] = await response.json();
+      const results = await Promise.allSettled(files.map(async file => {
+        const response = await fetch(assetUrl("recipes/" + file), { signal: controller.signal });
+        if (!response.ok) throw new Error(file);
+        return await response.json() as Recipe;
+      }));
+      if (controller.signal.aborted) return;
+      const loaded = results.flatMap(result => result.status === "fulfilled" ? [result.value] : []);
+      setRecipes(loaded);
+      if (loaded.length !== files.length) setError(`${files.length - loaded.length} recipe(s) could not be loaded.`);
     }
-
-    void load().catch((error) => {
-      console.error(error);
-
-      if (!cancelled) {
-        setRecipes([]);
-      }
+    load().catch(() => {
+      if (!controller.signal.aborted) setError("Could not load recipes. Try refreshing the page.");
+    }).finally(() => {
+      if (!controller.signal.aborted) setLoading(false);
     });
-
-    return () => {
-      cancelled = true;
-    };
+    return () => controller.abort();
   }, []);
-
-  return recipes;
+  return { recipes, loading, error };
 }

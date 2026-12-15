@@ -1,115 +1,60 @@
-import { useMemo } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useState } from "react";
+import { Link, useParams } from "react-router-dom";
 import RecipeImage from "../components/RecipeImage";
 import { useRecipes } from "../hooks/useRecipes";
-import { toApiUrl } from "../utils/api";
+import { assetUrl } from "../utils/api";
+import { displayAmount } from "../utils/pantry";
+import type { Recipe } from "../types/recipe";
+import CookingFeedback from "../components/CookingFeedback";
 
-function getDomain(url: string): string {
-  try {
-    return new URL(url).hostname.replace(/^www\./, "");
-  } catch {
-    return url;
-  }
+function CookingView({ recipe }: { recipe: Recipe }) {
+  const base = recipe.servings && recipe.servings > 0 ? recipe.servings : null;
+  const [servings, setServings] = useState(base ?? 1);
+  const [checked, setChecked] = useState<number[]>([]);
+  const [done, setDone] = useState<number[]>([]);
+  const factor = base ? servings / base : 1;
+  const toggle = (list: number[], index: number) => list.includes(index) ? list.filter(i => i !== index) : [...list, index];
+  return <article className="page detail">
+    <div className="detail-nav"><Link to="/">← All recipes</Link><button className="secondary" onClick={() => window.print()}>Print recipe</button></div>
+    <div className="eyebrow">FROM OUR RECIPE BOOK</div>
+    <h1>{recipe.title}</h1>
+    <div className="recipe-introduction">
+      <p className="intro">{recipe.description}</p>
+      {recipe.context && <p className="context">{recipe.context}</p>}
+      {Boolean(recipe.notes?.length) && <div className="kitchen-notes"><h2>From our kitchen</h2>{recipe.notes?.map((note,index)=><p key={index}>{note}</p>)}</div>}
+    </div>
+    <div className="tags">{recipe.tags.map(tag => <Link key={tag} to={`/?tag=${encodeURIComponent(tag)}`}>{tag}</Link>)}</div>
+    {recipe.image && <RecipeImage src={assetUrl(recipe.image)} alt={recipe.title} className="detail-photo" placeholderClassName="detail-photo photo-placeholder" />}
+    <div className="recipe-facts">
+      <div><small>Prep</small><strong>{recipe.prepTime == null ? "—" : recipe.prepTime + " min"}</strong></div>
+      <div><small>Cook</small><strong>{recipe.cookTime == null ? "—" : recipe.cookTime + " min"}</strong></div>
+      <div><small>Servings</small><strong>{base ? servings : "Not recorded"}</strong></div>
+    </div>
+    <div className="cooking-grid">
+      <section className="panel ingredients">
+        <h2>Ingredients</h2>
+        {base ? <div className="serving-controls"><button disabled={servings <= 1} onClick={() => setServings(s => s - 1)} aria-label="Fewer servings">−</button><span>{servings} servings</span><button disabled={servings >= Math.max(base, 30)} onClick={() => setServings(s => s + 1)} aria-label="More servings">+</button></div> : <p className="muted">Original quantities; serving size not recorded.</p>}
+        {factor !== 1 && <p className="muted">Numeric ingredient amounts scaled. Cooking times and written instructions remain unchanged.</p>}
+        <div className="checklist">{recipe.ingredients.map((i, idx) => <label key={idx} className={checked.includes(idx) ? "completed" : ""}><input type="checkbox" checked={checked.includes(idx)} onChange={() => setChecked(v => toggle(v,idx))}/><span><strong>{[displayAmount(i.amount,factor),i.unit].filter(Boolean).join(" ")}</strong> {i.name}</span></label>)}</div>
+      </section>
+      <section className="panel method">
+        <h2>Method</h2>
+        <p className="muted">{done.length} of {recipe.steps.length} steps complete</p>
+        <ol>{recipe.steps.map((step, idx) => <li key={idx} className={done.includes(idx) ? "completed" : ""}><label><input type="checkbox" checked={done.includes(idx)} onChange={() => setDone(v => toggle(v,idx))}/><span><strong>Step {idx + 1}</strong><br/>{step}</span></label></li>)}</ol>
+        <button className="text-button" onClick={() => {setChecked([]);setDone([]);}}>Reset cooking checklist</button>
+      </section>
+    </div>
+    <CookingFeedback recipe={recipe}/>
+    {recipe.sourceReference && <p className="source">Recipe source: {recipe.sourceReference}</p>}
+    {recipe.sourceUrl && /^https?:\/\//i.test(recipe.sourceUrl) && <p className="source">Original source: <a href={recipe.sourceUrl} target="_blank" rel="noreferrer">{recipe.sourceUrl}</a></p>}
+  </article>;
 }
 
 export default function RecipeDetail() {
   const { id } = useParams();
-  const navigate = useNavigate();
-  const recipes = useRecipes();
-
-  const recipe = useMemo(() => recipes.find((r) => r.id === id), [recipes, id]);
-
-  if (!recipe) return <div className="p-6">Loading...</div>;
-
-  return (
-    <div className="max-w-3xl mx-auto p-6">
-      <button
-        onClick={() => navigate(-1)}
-        className="mb-4 text-blue-600 hover:underline"
-      >
-        ← Back
-      </button>
-
-      {recipe.image && (
-        <RecipeImage
-          src={toApiUrl(recipe.image.replace(/^\.\//, "/"))}
-          alt={recipe.title}
-          className="rounded-2xl mb-6 w-full object-cover"
-          placeholderClassName="rounded-2xl mb-6 h-64 w-full bg-neutral-100"
-        />
-      )}
-
-      <h1 className="text-4xl font-bold mb-2">{recipe.title}</h1>
-
-      {!!recipe.tags?.length && (
-        <div className="flex flex-wrap gap-2 mb-4">
-          {recipe.tags.map((tag) => (
-            <button
-              key={tag}
-              onClick={() => navigate(`/?q=${encodeURIComponent(tag)}`)}
-              className="text-xs px-3 py-1 rounded-full bg-neutral-100 hover:bg-neutral-200"
-              title={`Search for ${tag}`}
-            >
-              {tag}
-            </button>
-          ))}
-        </div>
-      )}
-
-      {recipe.context && (
-        <p className="italic text-neutral-600 mb-4 text-lg">{recipe.context}</p>
-      )}
-
-      {recipe.sourceUrl && (
-        <a
-          href={recipe.sourceUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-block mb-6 text-blue-600 hover:underline"
-        >
-          Source: {getDomain(recipe.sourceUrl)}
-        </a>
-      )}
-
-      <p className="mb-6">{recipe.description}</p>
-
-      <div className="grid grid-cols-3 gap-3 mb-8 text-sm">
-        <div className="bg-white rounded-xl border p-3">
-          <div className="text-neutral-500">Prep</div>
-          <div className="font-semibold">{recipe.prepTime} min</div>
-        </div>
-        <div className="bg-white rounded-xl border p-3">
-          <div className="text-neutral-500">Cook</div>
-          <div className="font-semibold">{recipe.cookTime} min</div>
-        </div>
-        <div className="bg-white rounded-xl border p-3">
-          <div className="text-neutral-500">Servings</div>
-          <div className="font-semibold">{recipe.servings}</div>
-        </div>
-      </div>
-
-      <div className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">Ingredients</h2>
-        <ul className="space-y-2">
-          {recipe.ingredients.map((i, idx) => (
-            <li key={idx} className="flex gap-2">
-              <span className="font-semibold">
-                {i.amount} {i.unit}
-              </span>
-              <span>{i.name}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div>
-        <h2 className="text-2xl font-semibold mb-3">Instructions</h2>
-        <ol className="list-decimal list-inside space-y-2">
-          {recipe.steps.map((step, idx) => (
-            <li key={idx}>{step}</li>
-          ))}
-        </ol>
-      </div>
-    </div>
-  );
+  const { recipes, loading, error } = useRecipes();
+  const recipe = recipes.find(r => r.id === id);
+  if (loading) return <main className="page">Loading recipe…</main>;
+  if (!recipe) return <main className="page"><h1>Recipe not found</h1><p>{error || "This recipe is not in the collection."}</p><Link to="/">Back to recipes</Link></main>;
+  return <CookingView key={recipe.id} recipe={recipe}/>;
 }

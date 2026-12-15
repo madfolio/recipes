@@ -1,73 +1,13 @@
 import { useEffect, useState } from "react";
-import { toApiUrl } from "../utils/api";
-
-export type WeekPlan = {
-    saturday: string | null;
-    sunday: string | null;
-    monday: string | null;
-    tuesday: string | null;
-    wednesday: string | null;
-    thursday: string | null;
-    friday: string | null;
-};
-
-const EMPTY_WEEK: WeekPlan = {
-    saturday: null,
-    sunday: null,
-    monday: null,
-    tuesday: null,
-    wednesday: null,
-    thursday: null,
-    friday: null
-};
-
-export function useMealPlanner(weekKey: string, isEditable: boolean) {
-    const [plan, setPlan] = useState<WeekPlan>(EMPTY_WEEK);
-
-    useEffect(() => {
-        let cancelled = false;
-
-        async function load() {
-            const res = await fetch(toApiUrl(`/planner/${weekKey}`));
-            if (!res.ok) {
-                throw new Error(`Unable to load planner for week: ${weekKey}`);
-            }
-
-            const data = await res.json();
-            if (!cancelled) setPlan(data ?? EMPTY_WEEK);
-        }
-
-        load().catch(() => {
-            if (!cancelled) setPlan(EMPTY_WEEK);
-        });
-
-        return () => {
-            cancelled = true;
-        };
-    }, [weekKey]);
-
-    async function updateDay(day: keyof WeekPlan, recipeId: string) {
-        if (!isEditable) return;
-
-        const previous = plan;
-        const updated = { ...plan, [day]: recipeId };
-        setPlan(updated);
-
-        try {
-            const res = await fetch(toApiUrl(`/planner/${weekKey}`), {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(updated)
-            });
-
-            if (!res.ok) {
-                throw new Error(`Unable to save planner for week: ${weekKey}`);
-            }
-        } catch (error) {
-            console.error(error);
-            setPlan(previous);
-        }
-    }
-
-    return { plan, updateDay };
+import type { Plan } from "../utils/shopping";
+const KEY="our-kitchen:saturday-session:v1";
+type Draft={plan:Plan;extras:string;checked:Record<string,string>};
+const blank=():Draft=>({plan:{},extras:"",checked:{}});
+function restore():Draft {
+  try {const raw=sessionStorage.getItem(KEY);if(!raw)return blank();const saved=JSON.parse(raw);return {...blank(),...saved};}catch{return blank();}
+}
+export function useMealPlanner() {
+  const [draft,setDraft]=useState<Draft>(restore);
+  useEffect(()=>{try{sessionStorage.setItem(KEY,JSON.stringify(draft));}catch{/* The in-memory session still works. */}},[draft]);
+  return {draft,setDraft,reset:()=>setDraft(blank())};
 }
