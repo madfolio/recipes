@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
 
 const prompt = `Add a recipe to my GitHub cookbook, madfolio/recipes, using the attached photo or recipe text.
 1. Identify the title, source (book, author and page if known), ingredient quantities, units, preparation and cooking times, serving count and method.
@@ -9,8 +8,7 @@ const prompt = `Add a recipe to my GitHub cookbook, madfolio/recipes, using the 
 export default function AddRecipe() {
   const [status,setStatus]=useState("");
   return <main className="page import-page">
-    <Link to="/">← Back to meal planning</Link>
-    <div className="eyebrow">GROW YOUR COOKBOOK</div><h1>Add a recipe</h1>
+    <h1>Add a recipe</h1>
     <p className="intro">A photo is the input, not part of the published cookbook. Use ChatGPT to turn the page into structured ingredients and a method, then add the reviewed recipe to GitHub.</p>
     <section className="panel">
       <h2>From cookbook to kitchen</h2>
