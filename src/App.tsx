@@ -7,7 +7,7 @@ export default function App() {
   return (
     <HashRouter>
       <header className="site-header">
-        <Link to="/" className="brand">Our kitchen<span> / RECIPE BOOK</span></Link>
+        <Link to="/" className="brand">Home</Link>
         <nav className="site-nav"><Link to="/">Meal plan &amp; recipes</Link><Link to="/add">Add recipe</Link></nav>
       </header>
       <Routes>

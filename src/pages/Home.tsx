@@ -40,10 +40,8 @@ export default function Home() {
   return (
     <main className="page">
       <section className="hero">
-        <div className="eyebrow">THE HOUSEHOLD COOKBOOK</div>
         <h1>Saturday kitchen</h1>
-        <p>Choose this week's suppers, write them in your book, then take your shopping list to the shops.</p>
-        <div className="hero-stats"><span><strong>{recipes.length}</strong> recipes</span><span>Saturday–Friday meal planning</span></div>
+        <div className="hero-stats"><span><strong>{recipes.length}</strong> recipes</span></div>
       </section>
       <div className="session-guide"><button className="secondary" onClick={()=>document.getElementById("weekly-planner")?.scrollIntoView({behavior:"smooth"})}>1. Plan the week</button><button className="secondary" onClick={()=>document.getElementById("recipe-collection")?.scrollIntoView({behavior:"smooth"})}>2. Browse recipes</button><button className="secondary" onClick={()=>document.getElementById("shopping-list")?.scrollIntoView({behavior:"smooth"})}>3. Shopping list</button></div>
       <div className="workspace saturday-workspace">
