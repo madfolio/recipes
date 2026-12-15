@@ -18,7 +18,7 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 let browser;
 try{
-  browser=await chromium.launch({headless:true});
+  browser=await chromium.launch({headless:true, ...(process.env.SMOKE_BROWSER ? {executablePath:process.env.SMOKE_BROWSER} : {})});
   const page=await browser.newPage();
   const errors=[];
   page.on("pageerror",e=>{errors.push(e.message);console.error(e);});
