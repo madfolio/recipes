@@ -1,8 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import RecipeImage from "../components/RecipeImage";
 import { useRecipes } from "../hooks/useRecipes";
-import { assetUrl } from "../utils/api";
 import { displayAmount } from "../utils/pantry";
 import type { Recipe } from "../types/recipe";
 import CookingFeedback from "../components/CookingFeedback";
@@ -24,7 +22,6 @@ function CookingView({ recipe }: { recipe: Recipe }) {
       {Boolean(recipe.notes?.length) && <div className="kitchen-notes"><h2>From our kitchen</h2>{recipe.notes?.map((note,index)=><p key={index}>{note}</p>)}</div>}
     </div>
     <div className="tags">{recipe.tags.map(tag => <Link key={tag} to={`/?tag=${encodeURIComponent(tag)}`}>{tag}</Link>)}</div>
-    {recipe.image && <RecipeImage src={assetUrl(recipe.image)} alt={recipe.title} className="detail-photo" placeholderClassName="detail-photo photo-placeholder" />}
     <div className="recipe-facts">
       <div><small>Prep</small><strong>{recipe.prepTime == null ? "—" : recipe.prepTime + " min"}</strong></div>
       <div><small>Cook</small><strong>{recipe.cookTime == null ? "—" : recipe.cookTime + " min"}</strong></div>

@@ -28,6 +28,7 @@ try{
   await page.getByRole("heading",{name:"Saturday kitchen",exact:true}).waitFor();
   await page.locator(".recipe-card").first().waitFor();
   assert.equal(await page.locator(".recipe-card").count(),JSON.parse(await readFile("public/recipes/index.json","utf8")).length);
+  assert.equal(await page.locator(".recipe-card img").count(),0,"recipe cards must be text-only");
   await page.getByLabel("Saturday supper").selectOption("banana-pancakes");
   await page.getByRole("heading",{name:"Shopping list",exact:true}).waitFor();
   assert.ok(await page.locator(".shopping-group").count()>0,"shopping list was generated");
@@ -37,6 +38,10 @@ try{
   await page.locator('a[href="#/recipe/banana-pancakes"]').first().click();
   await page.getByRole("heading",{name:"Ingredients",exact:true}).waitFor();
   await page.getByRole("heading",{name:"Method",exact:true}).waitFor();
+  assert.equal(await page.locator(".detail img").count(),0,"recipe details must be text-only");
+  await page.goto(url+"#/recipe/kosheri");
+  await page.getByRole("heading",{name:"Koshari",exact:true}).waitFor();
+  assert.equal(await page.locator(".detail img").count(),0,"Koshari must not show a photo");
   await page.getByRole("link",{name:"Add recipe",exact:true}).click();
   await page.getByRole("heading",{name:"Add a recipe",exact:true}).waitFor();
   assert.deepEqual(errors,[]);
