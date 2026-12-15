@@ -8,7 +8,6 @@ export interface Recipe {
   title: string;
   description: string;
   context?: string;
-  image?: string;
   prepTime: number | null;
   cookTime: number | null;
   servings: number | null;
