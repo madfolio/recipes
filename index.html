@@ -7,15 +7,23 @@
 </head>
 <body>
   <div id="root"><main style="font:16px system-ui;max-width:36rem;margin:4rem auto;padding:1rem">
-    <h1>Saturday kitchen</h1><p>Loading your recipe book…</p><p id="startup-help" hidden>The application could not start. Reload this page to fetch the latest version. If this continues, try a private browser tab.</p><button id="startup-reload" hidden onclick="location.reload()">Reload</button>
+    <h1>Saturday kitchen</h1><p>Loading your recipe book…</p><p id="startup-help" hidden>The application could not start. Reload this page to fetch the latest version. If this continues, try a private browser tab.</p><button id="startup-reload" hidden onclick="location.reload()">Reload</button><pre id="startup-details" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px" hidden></pre>
     <noscript>JavaScript must be enabled to use the meal planner.</noscript>
   </main></div>
   <script>
-    function showStartupHelp() {
+    function showStartupHelp(event) {
       var help = document.getElementById('startup-help');
       var reload = document.getElementById('startup-reload');
       if (help) help.hidden = false;
       if (reload) reload.hidden = false;
+      var details = document.getElementById('startup-details');
+      if (details) {
+        details.hidden = false;
+        var target = event && event.target;
+        var reason = event && (event.message || (event.reason && String(event.reason)) || (target && (target.src || target.href)));
+        var entry = document.querySelector('script[type=module][src]');
+        details.textContent = (reason ? 'Startup error: ' + reason + '\n' : '') + 'Page: ' + location.href + '\nScript: ' + (entry ? entry.src : 'Missing module script');
+      }
     }
     window.addEventListener('error', showStartupHelp, true);
     window.addEventListener('unhandledrejection', showStartupHelp);
