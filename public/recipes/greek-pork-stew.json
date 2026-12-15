@@ -1,0 +1,115 @@
+{
+  "id": "greek-pork-stew",
+  "title": "Greek Pork Stew",
+  "description": "A Greek-inspired pork belly stew with tomatoes, white wine, warming stifado spices, kale and mixed beans.",
+  "context": "This turned out well. Score the pork rind before roasting and, if you like crackling, finish it under the grill. Cut across the belly into pieces and pile them on top of the stew to serve.",
+  "notes": [],
+  "sourceReference": "Own recipe, inspired by a Greek stifado seasoning packet. The individual spice proportions are an approximation of the packet's blend.",
+  "sourceUrl": "",
+  "prepTime": 15,
+  "cookTime": 80,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "Celery",
+      "amount": 0.5,
+      "unit": "bunch"
+    },
+    {
+      "name": "Onions",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "Olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Fresh pork belly, rind on",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "Dried basil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "Onion granules",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "Ground cinnamon",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "Ground allspice",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "Chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "Bay leaves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "Cherry tomatoes",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "White wine",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "Passata",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "Kale",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "Mixed beans, drained",
+      "amount": 1,
+      "unit": "tin"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 180°C.",
+    "Finely chop the onions and celery. Heat the olive oil in an ovenproof casserole and sweat the vegetables over a medium heat until softened.",
+    "Score the pork rind with a sharp knife, taking care not to cut into the meat. Add the pork belly skin-side up and rub the salt into the rind.",
+    "Sprinkle the basil, onion granules, cinnamon, allspice and chilli flakes over the pork and vegetables, and add the bay leaves.",
+    "Add the cherry tomatoes and white wine. Simmer for a few minutes to reduce the wine.",
+    "Add the passata and bring to the boil.",
+    "Transfer the uncovered casserole to the oven and roast for 1 hour, keeping the pork skin above the liquid. Check the pork is cooked through; extend the cooking time if necessary.",
+    "If crackling is wanted, lift the pork out and place it skin-side up under a hot grill until crisp. Watch closely to prevent burning.",
+    "Stir the kale and drained mixed beans into the tomato sauce. Simmer for 5–10 minutes until the kale is tender and the beans are heated through. Remove the bay leaves.",
+    "Cut the pork across the belly into serving pieces and pile them on top of the stew."
+  ],
+  "tags": [
+    "greek",
+    "pork",
+    "stew",
+    "beans",
+    "kale",
+    "one-pot",
+    "dinner"
+  ]
+}
