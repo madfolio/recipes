@@ -41,13 +41,14 @@ export default function Home() {
     <main className="page">
       <section className="hero">
         <div className="eyebrow">THE HOUSEHOLD COOKBOOK</div>
-        <h1>What's cooking?</h1>
-        <p>Find an old favourite, make something with what's in the fridge, or plan the week ahead.</p>
+        <h1>Saturday kitchen</h1>
+        <p>Choose this week's suppers, write them in your book, then take your shopping list to the shops.</p>
         <div className="hero-stats"><span><strong>{recipes.length}</strong> recipes</span><span>Saturday–Friday meal planning</span></div>
       </section>
-      <button className="mobile-planner secondary" onClick={() => document.getElementById("weekly-planner")?.scrollIntoView({behavior:"smooth"})}>Jump to weekly planner ↓</button>
-      <div className="workspace">
-        <section aria-label="Recipe collection">
+      <div className="session-guide"><button className="secondary" onClick={()=>document.getElementById("weekly-planner")?.scrollIntoView({behavior:"smooth"})}>1. Plan the week</button><button className="secondary" onClick={()=>document.getElementById("recipe-collection")?.scrollIntoView({behavior:"smooth"})}>2. Browse recipes</button><button className="secondary" onClick={()=>document.getElementById("shopping-list")?.scrollIntoView({behavior:"smooth"})}>3. Shopping list</button></div>
+      <div className="workspace saturday-workspace">
+        <aside id="weekly-planner"><WeeklyPlanner recipes={recipes} /></aside>
+        <section id="recipe-collection" aria-label="Recipe collection">
           <div className="tabs" aria-label="Search mode">
             <button aria-pressed={mode === "browse"} onClick={() => { changeParam("mode", ""); }}>Browse recipes</button>
             <button aria-pressed={mode === "pantry"} onClick={() => { changeParam("mode", "pantry"); }}>Use what I have</button>
@@ -67,7 +68,6 @@ export default function Home() {
           {!loading && !results.length && <p className="panel">No matching recipes. Try fewer filters or different ingredients.</p>}
           <div className="recipe-grid">{results.map(({recipe, matched}) => <RecipeCard key={recipe.id} recipe={recipe} matched={mode === "pantry" && terms.length ? matched : undefined} pantryCount={terms.length} />)}</div>
         </section>
-        <aside id="weekly-planner"><WeeklyPlanner recipes={recipes} /></aside>
       </div>
     </main>
   );
