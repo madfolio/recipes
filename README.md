@@ -24,6 +24,14 @@ Pick seven suppers, optionally adjust portions, and copy the menu. The list upda
 
 ## Add recipes
 
-Create a uniquely named JSON file from `public/recipes/.template.json` and add the filename to `public/recipes/index.json` in the same commit. ChatGPT with GitHub access can prepare and commit a recipe from text supplied by the user. No photo upload or OCR service is needed. Use null for unknown amounts, times or servings; preserve source information when available and only publish content you have rights to share. The repository and Pages site are public.
+Create a uniquely named JSON file from `public/recipes/.template.json` and add the filename to `public/recipes/index.json` in the same commit. Use the Add recipe page to copy the import instructions, then attach a photograph of a cookbook page in ChatGPT (or supply recipe text). ChatGPT can transcribe ingredient facts, write the method in your own wording, flag unclear details, and create the JSON/index update after review. The website itself does not store or process photos. Use null for unknown amounts, times or servings; preserve source information when available and only publish content you have rights to share. The repository and Pages site are public.
+
+## Cooking and feedback
+
+Open any recipe for a mobile-friendly ingredient list, serving adjustment, method and cooking checklists. The recipe intro displays the existing description and context, plus optional personal notes. After cooking, enter feedback in the recipe page and copy the update request into ChatGPT. Review the proposed wording before committing the revised JSON. Feedback is not permanently stored until committed; no server or browser GitHub token is required.
+
+## Long-term cookbook
+
+See [ROADMAP.md](ROADMAP.md) for the full user stories and a future print-ready cookbook export. The JSON collection is the source of truth; the physical planning book remains the source of meal history.
 
 Existing recipes and images remain unchanged. The meal planner has no dependency on the old server.

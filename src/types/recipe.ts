@@ -16,4 +16,6 @@ export interface Recipe {
   steps: string[];
   tags: string[];
   sourceUrl?: string;
+  sourceReference?: string;
+  notes?: string[];
 }

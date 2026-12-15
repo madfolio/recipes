@@ -5,6 +5,7 @@ import { useRecipes } from "../hooks/useRecipes";
 import { assetUrl } from "../utils/api";
 import { displayAmount } from "../utils/pantry";
 import type { Recipe } from "../types/recipe";
+import CookingFeedback from "../components/CookingFeedback";
 
 function CookingView({ recipe }: { recipe: Recipe }) {
   const base = recipe.servings && recipe.servings > 0 ? recipe.servings : null;
@@ -17,8 +18,11 @@ function CookingView({ recipe }: { recipe: Recipe }) {
     <div className="detail-nav"><Link to="/">← All recipes</Link><button className="secondary" onClick={() => window.print()}>Print recipe</button></div>
     <div className="eyebrow">FROM OUR RECIPE BOOK</div>
     <h1>{recipe.title}</h1>
-    {recipe.context && <p className="context">{recipe.context}</p>}
-    <p className="intro">{recipe.description}</p>
+    <div className="recipe-introduction">
+      <p className="intro">{recipe.description}</p>
+      {recipe.context && <p className="context">{recipe.context}</p>}
+      {Boolean(recipe.notes?.length) && <div className="kitchen-notes"><h2>From our kitchen</h2>{recipe.notes?.map((note,index)=><p key={index}>{note}</p>)}</div>}
+    </div>
     <div className="tags">{recipe.tags.map(tag => <Link key={tag} to={`/?tag=${encodeURIComponent(tag)}`}>{tag}</Link>)}</div>
     {recipe.image && <RecipeImage src={assetUrl(recipe.image)} alt={recipe.title} className="detail-photo" placeholderClassName="detail-photo photo-placeholder" />}
     <div className="recipe-facts">
@@ -40,6 +44,8 @@ function CookingView({ recipe }: { recipe: Recipe }) {
         <button className="text-button" onClick={() => {setChecked([]);setDone([]);}}>Reset cooking checklist</button>
       </section>
     </div>
+    <CookingFeedback recipe={recipe}/>
+    {recipe.sourceReference && <p className="source">Recipe source: {recipe.sourceReference}</p>}
     {recipe.sourceUrl && /^https?:\/\//i.test(recipe.sourceUrl) && <p className="source">Original source: <a href={recipe.sourceUrl} target="_blank" rel="noreferrer">{recipe.sourceUrl}</a></p>}
   </article>;
 }
