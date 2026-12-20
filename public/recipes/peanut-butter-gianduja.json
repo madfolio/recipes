@@ -1,0 +1,46 @@
+{
+  "id": "peanut-butter-gianduja",
+  "title": "Peanut Butter Gianduja",
+  "description": "Creamy milk chocolate and peanut butter squares with a crunch of salted peanuts. A simple homemade gift for Christmas or a little after-dinner treat.",
+  "context": "Makes about 45 pieces. Allow an additional 90 minutes for chilling and setting. The published yield and cutting dimensions do not quite match a full 20 cm square tin; adjust the size of the pieces to suit.",
+  "notes": [],
+  "sourceReference": "Octavia Lamb, The Guardian Feast, issue 463, 5 December 2026.",
+  "sourceUrl": "",
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 45,
+  "ingredients": [
+    {
+      "name": "milk chocolate (at least 35% cocoa solids)",
+      "amount": 360,
+      "unit": "g"
+    },
+    {
+      "name": "smooth natural peanut butter",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "roasted salted peanuts",
+      "amount": 80,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Line a 20 × 20 cm tin with baking parchment, leaving enough paper at the sides to lift the chocolate out later.",
+    "Chop the chocolate and melt it in a microwave-safe bowl at 600–650 W, stirring every 30 seconds. Alternatively, melt over gently simmering water without letting the bowl touch the water.",
+    "Remove from the heat and blend in the peanut butter until smooth. Roughly chop the salted peanuts and stir them through.",
+    "Spread the mixture in the lined tin and tap it gently on the counter to flatten it. Refrigerate for around 25 minutes, until firm enough to cut.",
+    "Lift onto a cutting board. Dip a sharp knife in hot water and wipe it dry; repeat between cuts. Slice into small rectangles (the original suggests roughly 1.5 × 3 cm), or divide into about 45 pieces.",
+    "Let the pieces finish setting at room temperature for one hour. Store in a tightly sealed container somewhere cool and dry for up to a month."
+  ],
+  "tags": [
+    "dessert",
+    "chocolate",
+    "peanut",
+    "vegetarian",
+    "gluten-free",
+    "christmas",
+    "confectionery"
+  ]
+}
