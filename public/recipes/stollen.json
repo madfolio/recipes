@@ -1,0 +1,115 @@
+{
+  "id": "stollen",
+  "title": "Stollen",
+  "description": "A festive, fruit-filled yeasted bread wrapped around a marzipan centre and finished with lemon glaze.",
+  "context": "Makes one loaf. Allow time for both rises; the first may take up to 2 hours. The ingredient list specifies 350 g flour, while the method specifies 300 g plus 25 g for kneading. This version uses the listed 350 g total, reserving 25 g for kneading.",
+  "notes": [],
+  "sourceReference": "Delia Smith, Delia Smith's Christmas, pp. 20–21.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": 40,
+  "servings": null,
+  "ingredients": [
+    {
+      "name": "milk",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "caster sugar",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "dried yeast",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "strong white bread flour",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "softened butter",
+      "amount": 110,
+      "unit": "g"
+    },
+    {
+      "name": "egg (size 2 in the original)",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "currants",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "sultanas",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "mixed candied peel",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "no-soak dried apricots",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "glacé cherries",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "almonds (chopped)",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "lemon (zest)",
+      "amount": 0.5,
+      "unit": "whole"
+    },
+    {
+      "name": "marzipan",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "name": "icing sugar (glaze)",
+      "amount": 110,
+      "unit": "g"
+    },
+    {
+      "name": "lemon juice (glaze)",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    "Warm the milk until lukewarm. Stir in the yeast and 1 teaspoon of the caster sugar, then wait for a frothy layer to form.",
+    "Combine the bread flour (reserving 25 g), salt and remaining caster sugar. Make a well and add the yeast mixture, softened butter and beaten egg. Mix into a dough.",
+    "Dice the peel and apricots; rinse and quarter the cherries. Work the fruit, chopped almonds and lemon zest into the dough. Knead for about 5 minutes until elastic.",
+    "Cover and leave in a warm place until doubled in volume. Turn onto the worktop dusted with the reserved flour, knock back and knead until smooth.",
+    "Flatten the dough into a 25 × 20 cm rectangle. Roll the marzipan into a log slightly shorter than the dough and lay it along the centre. Fold the dough over the marzipan and transfer to a baking sheet.",
+    "Leave to rise again until doubled. Preheat the oven to 190°C and bake for 35–40 minutes. Cool on the tray for 5 minutes, then move to a rack.",
+    "Whisk the sifted icing sugar with the lemon juice to form a glaze. Spread over the loaf while it is still warm. Slice to serve; the loaf can also be frozen."
+  ],
+  "tags": [
+    "christmas",
+    "baking",
+    "bread",
+    "sweet",
+    "make-ahead"
+  ]
+}
