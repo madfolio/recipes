@@ -1,0 +1,97 @@
+{
+  "id": "homemade-christmas-mincemeat",
+  "title": "Homemade Christmas Mincemeat",
+  "description": "Spiced dried fruit, apples, citrus and almonds with suet and brandy, ready for mince pies.",
+  "context": "Makes about 2.75 kg. Allow 12 hours for the flavours to develop before baking. Vegetarian suet may be substituted.",
+  "notes": [],
+  "sourceReference": "Delia Smith, Delia Smith's Christmas, p. 41.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": 180,
+  "servings": null,
+  "ingredients": [
+    {
+      "name": "Bramley apples",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "shredded suet",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "raisins",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "sultanas",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "currants",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "mixed candied peel",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "soft dark brown sugar",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "oranges (zest and juice)",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "lemons (zest and juice)",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "whole almonds",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "ground mixed spice",
+      "amount": 4,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground cinnamon",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "nutmeg (freshly grated)",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "brandy",
+      "amount": 6,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    "Core the apples and dice them finely, leaving the skins on. Finely chop the candied peel and slice the almonds into slivers.",
+    "Combine all the ingredients apart from the brandy in a large ovenproof bowl. Cover and rest in a cool place for 12 hours.",
+    "Heat the oven to 120°C. Loosely cover the bowl with foil and cook for 3 hours.",
+    "Stir periodically as the mixture cools, distributing the melted suet evenly around the fruit.",
+    "Once completely cold, mix in the brandy. Portion into clean containers and refrigerate or freeze rather than assuming the mixture is shelf-stable."
+  ],
+  "tags": [
+    "christmas",
+    "baking",
+    "mince-pies",
+    "preserve"
+  ]
+}

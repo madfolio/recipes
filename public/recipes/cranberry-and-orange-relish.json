@@ -1,0 +1,63 @@
+{
+  "id": "cranberry-and-orange-relish",
+  "title": "Cranberry and Orange Relish",
+  "description": "A tart cranberry relish scented with orange, ginger, cinnamon and port.",
+  "context": "Serves 8. Ground ginger (½ tsp) can replace the fresh ginger. Add 2–3 tablespoons of port to taste.",
+  "notes": [],
+  "sourceReference": "Delia Smith, Delia Smith's Christmas, pp. 193–194.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": 5,
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "fresh cranberries",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "large orange (rind and juice)",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "cinnamon stick",
+      "amount": 4,
+      "unit": "cm"
+    },
+    {
+      "name": "whole cloves",
+      "amount": 4,
+      "unit": "whole"
+    },
+    {
+      "name": "fresh root ginger (grated, heaped)",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "caster sugar",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "name": "port",
+      "amount": "2–3",
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    "Pulse the cranberries in a food processor until finely chopped and transfer to a saucepan.",
+    "Peel thin strips of coloured orange rind, avoiding the white pith. Cut into fine shreds and add to the pan with the orange juice.",
+    "Add the ginger, sugar, cinnamon and cloves. Bring to a gentle simmer, cover and cook for about 5 minutes.",
+    "Take the pan off the heat and stir in the port. Cool, cover and refrigerate until needed. Remove the cinnamon and cloves before serving."
+  ],
+  "tags": [
+    "christmas",
+    "side",
+    "condiment",
+    "sauce",
+    "make-ahead",
+    "vegetarian"
+  ]
+}

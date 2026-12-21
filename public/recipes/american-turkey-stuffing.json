@@ -1,0 +1,86 @@
+{
+  "id": "american-turkey-stuffing",
+  "title": "American Turkey Stuffing",
+  "description": "Pork sausage, bread, apple, walnut and thyme stuffing for a festive roast.",
+  "context": "This page covers the preparation of the stuffing, not the final cooking instructions. See the turkey-roasting directions in the book for the next stage; do not serve the mixture without cooking it through.",
+  "notes": [],
+  "sourceReference": "Delia Smith, Delia Smith's Christmas, The Last 36 Hours, American Turkey Stuffing.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": null,
+  "ingredients": [
+    {
+      "name": "white bread",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "name": "onions",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "celery",
+      "amount": 4,
+      "unit": "sticks"
+    },
+    {
+      "name": "thin pork sausages",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "Bramley apples",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "walnuts",
+      "amount": 110,
+      "unit": "g"
+    },
+    {
+      "name": "butter",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "fresh thyme (chopped)",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "name": "small lemon (zest)",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "ground mace",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Cut the bread, celery and skinned sausages into approximately 1 cm pieces. Finely chop the onions, core and chop the apples, and chop the walnuts.",
+    "Melt the butter in a large frying pan. Fry the onions, celery and sausage pieces for roughly 10 minutes until lightly browned.",
+    "Transfer to a mixing bowl. Toss with the bread, apples, walnuts, thyme, lemon zest and mace. Season with salt and pepper.",
+    "Cook the prepared stuffing thoroughly before serving, following the final roasting instructions for your chosen cooking method."
+  ],
+  "tags": [
+    "christmas",
+    "side",
+    "stuffing",
+    "pork"
+  ]
+}

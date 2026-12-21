@@ -1,0 +1,119 @@
+{
+  "id": "classic-christmas-cake",
+  "title": "The Classic Christmas Cake",
+  "description": "A rich, dark fruit cake with brandy, citrus zest, spices and almonds.",
+  "context": "Makes one 20 cm round cake or one 18 cm square cake. Soak the fruit for 12 hours before baking. This version uses the handwritten fruit weights (420 g currants, 190 g sultanas and 190 g raisins) and the 50 g optional almond topping from the method (the printed ingredient list specifies 110 g).",
+  "notes": [],
+  "sourceReference": "Delia Smith, Delia Smith's Christmas, pp. 14–15.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": 285,
+  "servings": null,
+  "ingredients": [
+    {
+      "name": "currants",
+      "amount": 420,
+      "unit": "g"
+    },
+    {
+      "name": "sultanas",
+      "amount": 190,
+      "unit": "g"
+    },
+    {
+      "name": "raisins",
+      "amount": 190,
+      "unit": "g"
+    },
+    {
+      "name": "glacé cherries",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "mixed candied peel",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "brandy",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "plain flour",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "nutmeg (freshly grated)",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground mixed spice",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "unsalted butter",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "soft brown sugar",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "eggs (size 1 in the original)",
+      "amount": 4,
+      "unit": "whole"
+    },
+    {
+      "name": "almonds (chopped)",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "black treacle",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "name": "lemon (zest)",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "orange (zest)",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "whole blanched almonds (optional topping, if not icing)",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Rinse, dry and finely chop the cherries. Finely chop the peel and combine it with the dried fruit and cherries. Stir in the brandy, cover and leave for 12 hours.",
+    "Preheat the oven to 140°C. Grease and line a 20 cm round or 18 cm square cake tin with baking parchment, protecting the outside of the tin with a band of brown paper.",
+    "Sift the flour with the salt and spices. In a separate bowl, beat the butter and sugar until pale and airy. Beat the eggs and gradually incorporate them in small additions.",
+    "Gently fold in the flour mixture, then the soaked fruit, chopped almonds, treacle and citrus zests.",
+    "Spoon into the tin and level the surface. If leaving the cake uniced, arrange the optional blanched almonds over the top. Cover loosely with two layers of parchment with a small central opening.",
+    "Bake on the lowest oven shelf for 4½–4¾ hours; do not open the oven to check before 4 hours. Check that a skewer comes out clean; the cake may need another 30–45 minutes.",
+    "Cool in the tin for 30 minutes, then transfer to a wire rack. Once cold, wrap and store in an airtight tin. If feeding the cake with brandy before Christmas, see page 13 for the original feeding instructions."
+  ],
+  "tags": [
+    "christmas",
+    "cake",
+    "baking",
+    "make-ahead"
+  ]
+}
