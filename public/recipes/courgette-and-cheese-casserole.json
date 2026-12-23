@@ -1,0 +1,69 @@
+{
+  "id": "courgette-and-cheese-casserole",
+  "title": "Courgette and Cheese Casserole",
+  "description": "Layers of tender courgettes and mozzarella with basil, lemon and a golden breadcrumb crust.",
+  "context": "A make-ahead vegetable side dish that can be frozen before baking. Allow about 10 minutes to cook the courgettes, plus time to toast the breadcrumbs and cool the assembled dish; bake from frozen for 35–40 minutes. Choose cheese made with vegetarian rennet if serving as a vegetarian dish.",
+  "notes": [],
+  "sourceReference": "The Complete Encyclopedia of Home Freezing, Courgette (Zucchini) and Cheese Casserole.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": null,
+  "ingredients": [
+    {
+      "name": "butter",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "courgettes",
+      "amount": 750,
+      "unit": "g"
+    },
+    {
+      "name": "fresh basil (chopped)",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "name": "lemon juice",
+      "amount": 5,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "mozzarella (or another soft cheese)",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "name": "dried breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Wash the courgettes and cut them into thick rounds. Heat half the butter in a deep frying pan and sauté the courgettes for around 10 minutes, until barely tender.",
+    "Off the heat, toss the courgettes with the chopped basil, lemon juice and seasoning.",
+    "Lightly grease a freezer-to-oven-safe dish or a foil tray. Layer half the courgettes and half the thinly sliced cheese, then repeat.",
+    "Toast the breadcrumbs in the remaining butter until golden and scatter them over the assembled dish.",
+    "To freeze, cool the casserole promptly, cover with cling film and a second layer of foil or a freezer bag, then label and freeze.",
+    "For serving from frozen, remove all wrapping and bake at 180°C for 35–40 minutes, or until piping hot throughout and the topping is crisp. Serve in the baking dish."
+  ],
+  "tags": [
+    "vegetarian",
+    "side",
+    "casserole",
+    "make-ahead",
+    "freezer-friendly"
+  ]
+}
