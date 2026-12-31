@@ -1,0 +1,173 @@
+{
+  "id": "green-chilli-con-carne-with-warm-cornbread",
+  "title": "Green Chilli con Carne with Warm Cornbread",
+  "description": "A slow-simmered pork and pancetta chilli with green herbs, lime and a sweetcorn-polenta bread.",
+  "context": "A warming Christmas Eve dinner. Bake the cornbread while the pork simmers. For a milder chilli, remove the jalapeño seeds and membranes or reduce the number of jalapeños.",
+  "notes": [
+    "The source marks this recipe gluten-free; check the stock, polenta and baking powder labels if necessary.",
+    "The ingredients are ordered with the chilli first and cornbread starting at the sweetcorn. Salt and water quantities include amounts stated in the method."
+  ],
+  "sourceReference": "Yotam Ottolenghi, The Guardian Feast, p. 3, Green chilli con carne with warm cornbread (date not visible).",
+  "sourceUrl": "",
+  "prepTime": 30,
+  "cookTime": 95,
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "jalapeños",
+      "amount": 3,
+      "unit": "whole"
+    },
+    {
+      "name": "onions",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "oregano leaves",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions",
+      "amount": 6,
+      "unit": "whole"
+    },
+    {
+      "name": "fresh coriander",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "ground coriander",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "honey",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "olive oil",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "pancetta (cubed)",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "name": "pork shoulder (diced)",
+      "amount": 1000,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "lime",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "chicken stock",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "fresh coriander leaves (to serve)",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "frozen sweetcorn kernels",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "quick-cook polenta",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "runny honey",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Greek-style yoghurt",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "unsalted butter",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "green chilli",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "spring onions",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "small garlic clove",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "baking powder",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "name": "bicarbonate of soda",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    "For the chilli, roughly chop the jalapeños, peeled onions and six spring onions. Pulse them with the oregano, 30 g coriander, ground coriander, cumin and 2 tbsp honey until finely minced. Set aside 4 tbsp of the mixture for finishing.",
+    "Heat half the olive oil (30 ml) in a heavy pan over medium-high heat. Brown the pancetta for 1–2 minutes, then add the patted-dry pork and fry for about 6 minutes, turning occasionally.",
+    "Mix in the remaining minced herb and chilli mixture with 1½ tsp salt. Cook for 8 minutes, stirring occasionally. Halve the lime and add both halves, the stock and 150 ml water. Bring to a simmer, lower the heat to medium-low and cook covered for 70 minutes.",
+    "For the cornbread, heat the oven to 190°C (180°C fan, gas 6). Grease and line a 22 cm cake tin. Defrost the sweetcorn, melt the butter, deseed and finely chop the green chilli, chop the remaining spring onion and crush the garlic.",
+    "Blend the sweetcorn, eggs, polenta, 50 g runny honey, yoghurt, melted butter, green chilli, spring onion, garlic, baking powder, bicarbonate of soda and ¾ tsp salt into a batter. Pour it into the tin.",
+    "Bake for 25 minutes, then lower the oven to 170°C (160°C fan, gas 4) and bake for another 6 minutes.",
+    "Combine the reserved jalapeño mixture with the remaining 30 ml olive oil. Fold it into the cooked pork along with 3 tbsp finely chopped coriander leaves. Serve with the warm cornbread."
+  ],
+  "tags": [
+    "pork",
+    "chilli",
+    "dinner",
+    "christmas",
+    "gluten-free"
+  ]
+}
