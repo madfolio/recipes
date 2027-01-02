@@ -1,0 +1,79 @@
+{
+  "id": "buttered-salmon-with-red-onion-capers-and-dill",
+  "title": "Buttered Salmon with Red Onion, Capers and Dill",
+  "description": "Oven-roasted salmon topped with browned butter, lemon, capers, red onion and fresh dill.",
+  "context": "A favourite of Catherine Stevenson.",
+  "notes": [
+    "Use 30–45 ml of drained capers, according to taste.",
+    "The toasted sesame seeds are optional."
+  ],
+  "sourceReference": "Alison Roman – Buttered Salmon with Red Onion, Capers and Dill",
+  "sourceUrl": "https://www.alisoneroman.com/recipes/buttered-salmon/",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "salmon fillet",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "name": "lemon",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "unsalted butter",
+      "amount": 85,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "red onion",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "capers",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "fresh dill",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "toasted sesame seeds (optional)",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Heat the oven to 165°C. Season the salmon and place it skin-side down in a baking dish.",
+    "Brown the butter in a frying pan.",
+    "Add the olive oil, thinly sliced half-lemon and half the sliced onion. Fry until lightly crisp, then add the drained capers.",
+    "Spoon the butter mixture over the salmon and roast for 12–15 minutes, or until cooked to your liking.",
+    "Finish with fresh dill, the remaining onion, lemon juice and optional sesame seeds."
+  ],
+  "tags": [
+    "fish",
+    "salmon",
+    "family favourites"
+  ]
+}
