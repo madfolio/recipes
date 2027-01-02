@@ -1,0 +1,71 @@
+{
+  "id": "kale-tomato-and-lemon-magic-one-pot-spaghetti",
+  "title": "Kale, tomato and lemon magic one-pot spaghetti",
+  "description": "A speedy pasta supper with cherry tomatoes, greens and lemon zest, cooked together in one pan.",
+  "context": "Serves 4 generously. The book gives 15 minutes total; separate prep and cook times are not specified. Use a wide, shallow pan with a lid that will hold the dry spaghetti flat.",
+  "notes": [
+    "Choose vegetarian Parmesan-style cheese if needed, or leave it off for a vegan version. Use a gluten-free pasta if required.",
+    "Reduce the salt slightly if using fine table salt instead of coarse sea salt."
+  ],
+  "sourceReference": "Anna Jones, A Modern Way to Cook, p. 24.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "spaghetti or linguine",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "cherry tomatoes",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "large unwaxed lemons (zest)",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "olive oil",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "sea salt (heaped teaspoons)",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "kale or spinach",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "water",
+      "amount": 1000,
+      "unit": "ml"
+    },
+    {
+      "name": "vegetarian Parmesan-style cheese (optional)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Boil a kettle. Halve the cherry tomatoes and place them in the pan with the dry pasta, lemon zest, olive oil and salt.",
+    "Pour in 1 litre of just-boiled water. Cover and bring back to a boil, then uncover and cook briskly for 6 minutes. Turn the spaghetti with tongs about every 30 seconds to keep it from sticking.",
+    "While the pasta cooks, strip any tough stems from the greens and tear the leaves. After the first 6 minutes, stir the greens into the pasta and cook for another 2 minutes.",
+    "Remove from the heat once the pasta is tender and the liquid has reduced to a light sauce. Divide into bowls and add the optional cheese."
+  ],
+  "tags": [
+    "pasta",
+    "vegetarian",
+    "one-pot",
+    "quick",
+    "kale",
+    "lemon"
+  ]
+}
