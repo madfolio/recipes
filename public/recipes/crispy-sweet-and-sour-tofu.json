@@ -1,0 +1,93 @@
+{
+  "id": "crispy-sweet-and-sour-tofu",
+  "title": "Crispy Sweet & Sour Tofu",
+  "description": "Crispy golden tofu tossed in homemade pineapple sweet-and-sour sauce.",
+  "context": "Combines the family sweet-and-sour sauce with the shallow-fried tofu technique from Black pepper tofu.",
+  "notes": [
+    "The tin size and the amounts of coating cornflour, frying oil and rice are unspecified. Reserve 150 ml pineapple juice from the tin for the sauce.",
+    "The standalone sweet-and-sour sauce recipe is unchanged."
+  ],
+  "sourceReference": "Family handwritten Sweet 'n' Sour sauce recipe; tofu frying method adapted from the supplied Black pepper tofu cookbook page.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "firm tofu",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "cornflour (for coating)",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil (for frying)",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "pineapple chunks in juice (reserve 150 ml juice)",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "name": "water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "cornflour",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "white wine vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soft brown sugar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tomato ketchup",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "rice (to serve)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Drain the pineapple and gradually mix 150 ml of the reserved juice with the 2 tbsp sauce cornflour until smooth.",
+    "Add the water, soy sauce, white wine vinegar, soft brown sugar, ketchup and chilli flakes.",
+    "Cut the tofu into roughly 3 × 2 cm pieces. Dust with cornflour and shake off the excess.",
+    "Heat a 5 mm layer of vegetable oil in a frying pan. Fry the tofu in batches, turning until golden and crisp on all sides. Drain on kitchen paper.",
+    "Remove the excess frying oil. Add the sauce and pineapple chunks, bring to the boil and stir until thickened.",
+    "Toss the crispy tofu in the sauce just before serving so it retains its crunch.",
+    "Serve with steamed rice."
+  ],
+  "tags": [
+    "vegan",
+    "vegetarian",
+    "tofu",
+    "chinese-inspired",
+    "sweetandsour"
+  ]
+}
