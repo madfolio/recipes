@@ -1,0 +1,112 @@
+{
+  "id": "baked-chicken-curry",
+  "title": "Baked Chicken Curry",
+  "description": "Bone-in chicken baked in a tomato and coconut milk sauce with toasted spices.",
+  "context": "Recommended by Sarah.",
+  "notes": [
+    "Handwritten note: Doesn't freeze very well.",
+    "Use heaped teaspoons for the cumin, coriander and fennel seeds.",
+    "Use 45–60 ml sunflower or groundnut oil."
+  ],
+  "sourceReference": "Hugh Fearnley-Whittingstall, River Cottage Every Day, p. 223 (recipe photograph shared by Sarah).",
+  "sourceUrl": "https://rivercottage.net/recipes/baked-chicken-curry/",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "cumin seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "coriander seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "fennel seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground turmeric",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground fenugreek",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "large onion",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "green chilli",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "fresh ginger",
+      "amount": 1,
+      "unit": "thumb-sized piece"
+    },
+    {
+      "name": "sunflower or groundnut oil",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "name": "skin-on bone-in chicken pieces",
+      "amount": 1500,
+      "unit": "g"
+    },
+    {
+      "name": "tinned tomatoes",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "sea salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "basmati rice (to serve)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180°C. If desired, toast the cumin, coriander and fennel seeds in a dry pan for 1–2 minutes. Grind them coarsely and combine with the turmeric and fenugreek.",
+    "Roughly chop the onion, garlic, chilli and ginger. Blend together to form a coarse paste.",
+    "Heat 30 ml of the oil in a frying pan. Season the chicken, brown in batches and transfer to a roasting dish with the skin facing up.",
+    "Lower the heat and briefly fry the spice mixture, then stir in the onion paste. Cook for around 5 minutes, adding more oil if needed.",
+    "Blend the tomatoes with the coconut milk, then stir into the frying pan and bring to a simmer. Season with about 1 tsp salt and black pepper. Pour over and around the chicken, leaving the skin mostly clear of sauce.",
+    "Bake uncovered for around 1 hour, basting and turning a couple of times, until the chicken is cooked through and browned. Serve with basmati rice."
+  ],
+  "tags": [
+    "chicken",
+    "curry",
+    "dinner",
+    "family favourites"
+  ]
+}

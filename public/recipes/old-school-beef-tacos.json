@@ -1,0 +1,138 @@
+{
+  "id": "old-school-beef-tacos",
+  "title": "Old School Beef Tacos",
+  "description": "Seasoned beef mince in taco shells or tortillas with cheese and fresh toppings.",
+  "context": "Recommended by Sarah.",
+  "notes": [
+    "Makes around 10–12 tacos (approximately four servings).",
+    "Bake the filled shells for melted cheese, or warm the shells separately and let everyone assemble their own tacos.",
+    "Taco sauce and cayenne are optional; vary toppings and spice to taste."
+  ],
+  "sourceReference": "Nagi Maehashi, RecipeTin Eats – Old School Beef Taco recipe.",
+  "sourceUrl": "https://www.recipetineats.com/ground-beef-tacos-recipe/",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "beef mince",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "taco shells or tortillas",
+      "amount": 10,
+      "unit": ""
+    },
+    {
+      "name": "cooking oil",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "onion",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomato purée",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "water",
+      "amount": 65,
+      "unit": "ml"
+    },
+    {
+      "name": "garlic powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "onion powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "dried oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "cayenne pepper (optional)",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "grated cheese",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "iceberg lettuce",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "tomatoes",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "red or white onion",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "sour cream",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "taco sauce (optional)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "If baking the filled shells, heat the oven to 180°C.",
+    "Combine the garlic powder, onion powder, oregano, cumin, paprika, cayenne, salt and black pepper to make the taco seasoning.",
+    "Finely chop the onion and mince the garlic. Heat the oil in a frying pan and fry them for about 2 minutes. Add the beef and break it up as it browns.",
+    "Stir in the taco seasoning, and cook until the mince is no longer pink. Stir in the tomato purée and water, then simmer until the filling is moist but not watery.",
+    "For baked tacos, arrange the shells in a baking dish, add the filling and cheese, then bake for 5–7 minutes. Alternatively, warm shells or tortillas according to their packet instructions and serve the filling separately.",
+    "Serve with chopped tomato and onion, shredded lettuce, grated cheese, sour cream and taco sauce if desired."
+  ],
+  "tags": [
+    "beef",
+    "tacos",
+    "mexican",
+    "dinner",
+    "family favourites"
+  ]
+}
