@@ -1,0 +1,121 @@
+{
+  "id": "vegan-miso-ramen",
+  "title": "Vegan Miso Ramen",
+  "description": "Noodles in a miso-seasoned vegetable broth with tofu and greens.",
+  "context": "",
+  "notes": [
+    "Wagamama lists tofu among the ingredients but does not specify when to cook it; frying it with the vegetables is an adaptation."
+  ],
+  "sourceReference": "Wagamama — Vegan Miso Ramen",
+  "sourceUrl": "https://www.wagamama.com/cook/ramen/vegan-miso-ramen",
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegan stock",
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "name": "ramen noodles",
+      "amount": 2,
+      "unit": "nests"
+    },
+    {
+      "name": "firm tofu",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "miso paste",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "mushrooms",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "mangetout",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "red onion",
+      "amount": 0.5,
+      "unit": "whole"
+    },
+    {
+      "name": "baby spinach",
+      "amount": 2,
+      "unit": "handfuls"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "tahini",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "chilli oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "chilli",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "coriander",
+      "amount": 0.5,
+      "unit": "bunch"
+    },
+    {
+      "name": "shichimi",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "sesame seeds (to garnish)",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "extra chilli oil (to garnish)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Slice the mushrooms and onion, rinse the mangetout and dice the tofu into 2 cm cubes.",
+    "Cook the noodles, drain and rinse with cold water.",
+    "Bring the stock to a simmer.",
+    "Fry the tofu and vegetables in vegetable oil. Add the crushed garlic, sesame oil, miso, tahini and chilli oil, loosening with a little stock.",
+    "Reheat the noodles in the broth and divide between two bowls.",
+    "Add the spinach, tofu and vegetables. Finish with sliced chilli, coriander, sesame seeds, shichimi and chilli oil."
+  ],
+  "tags": [
+    "japanese",
+    "vegan",
+    "vegetarian",
+    "ramen",
+    "quick-meals"
+  ]
+}
