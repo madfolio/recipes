@@ -1,0 +1,107 @@
+{
+  "id": "curried-lentil-tomato-and-coconut-soup",
+  "title": "Curried lentil, tomato and coconut soup",
+  "description": "Red lentils and tomatoes simmered in spiced coconut milk with fresh coriander and ginger.",
+  "context": "Serves 4. The timed cooking stages add up to 36 minutes, plus time to bring the soup to a boil; separate overall prep and cook times are not specified.",
+  "notes": [
+    "Blend the finished soup if you prefer a smooth texture. Lime wedges are an optional garnish. The original suggests freezing for up to one month."
+  ],
+  "sourceReference": "Yotam Ottolenghi, SIMPLE, p. 52.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "coconut oil or sunflower oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "medium curry powder",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chilli flakes",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "fresh ginger",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "red lentils",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "chopped tomatoes (canned)",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "fresh coriander stalks",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "fresh coriander leaves",
+      "amount": 5,
+      "unit": "g"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "water (plus extra to thin if needed)",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "lime wedges (optional)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Heat the oil in a saucepan over medium-high heat. Cook the finely chopped onion for 8 minutes, stirring until softened and lightly caramelised.",
+    "Add the curry powder, chilli flakes, crushed garlic and peeled, finely chopped ginger. Keep stirring for 2 minutes, then add the rinsed, drained lentils and cook for 1 minute more.",
+    "Stir in the tomatoes, chopped coriander stalks, 600 ml water, salt and plenty of black pepper. Whisk the coconut milk until evenly mixed, keep back 4 tbsp for serving and pour the rest into the pan.",
+    "Bring the soup to a boil and simmer over medium heat for about 25 minutes, until the lentils have softened but are not falling apart. If the soup is too thick, add another 100–150 ml water.",
+    "Ladle into bowls and finish with reserved coconut milk and coriander leaves. Serve with lime wedges if desired."
+  ],
+  "tags": [
+    "soup",
+    "vegan",
+    "vegetarian",
+    "dairyfree",
+    "lentils",
+    "curry",
+    "make-ahead"
+  ]
+}
