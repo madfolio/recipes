@@ -1,0 +1,133 @@
+{
+  "id": "sticky-sesame-chicken-or-tofu",
+  "title": "Sticky Sesame Chicken or Tofu",
+  "description": "Crispy coated chicken or tofu tossed in a sweet, tangy sesame and soy sauce.",
+  "context": "Recommended by Sarah, from her handwritten recipe.",
+  "notes": [
+    "The recipe is written for chicken; substitute approximately 500 g firm tofu for the chicken breasts if preferred.",
+    "Four servings and the tofu quantity are estimates agreed for the recipe book.",
+    "Use sweet chilli sauce or sriracha depending on your preferred heat. Rice vinegar may be replaced with white wine vinegar."
+  ],
+  "sourceReference": "Sarah's handwritten recipe; closely matches Nicky's Kitchen Sanctuary, Crispy Sesame Chicken with a Sticky Asian Sauce.",
+  "sourceUrl": "https://www.kitchensanctuary.com/crispy-sesame-chicken-sticky-asian-sauce/",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "chicken breasts",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 75,
+      "unit": "ml"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "cornflour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "plain flour",
+      "amount": 10,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "garlic salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "spring onions",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "sesame seeds",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "sesame oil",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "rice vinegar",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "name": "honey",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "sweet chilli sauce or sriracha",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "ketchup",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "rice (to serve)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Cut the chicken or firm tofu into bite-sized pieces. Pat the tofu dry if using. Beat the eggs in a bowl.",
+    "Combine the plain flour, salt, pepper, garlic salt and paprika in another bowl. Put the cornflour in a separate dish.",
+    "Coat each piece first in cornflour, then beaten egg, and finally the seasoned plain flour.",
+    "Heat the vegetable oil in a large frying pan or wok. Fry the pieces until crisp and golden, ensuring chicken is cooked through. Remove and drain.",
+    "Drain excess oil from the pan. Add the sesame oil, minced garlic, vinegar, honey, sweet chilli sauce or sriracha, ketchup, brown sugar and soy sauce. Simmer for 2–3 minutes until reduced by about one third.",
+    "Return the fried chicken or tofu to the pan and toss until coated. Cook for another 1–2 minutes. Serve with rice, sesame seeds and sliced spring onions."
+  ],
+  "tags": [
+    "chicken",
+    "tofu",
+    "dinner",
+    "family favourites",
+    "asian"
+  ]
+}
