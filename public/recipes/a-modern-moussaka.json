@@ -1,0 +1,97 @@
+{
+  "id": "a-modern-moussaka",
+  "title": "A modern moussaka",
+  "description": "A meat-free bake of crisp new potatoes, lemony roasted tomatoes and charred aubergines under a creamy plant-based béchamel.",
+  "context": "The photographed recipe serves 4–6 and gives 45 minutes total. The scaling baseline is 4, using the full original quantities. Separate prep and cook times are not specified.",
+  "notes": [
+    "For a dairy version, replace the coconut oil with butter and the almond milk with cow's milk."
+  ],
+  "sourceReference": "Anna Jones, A Modern Way to Cook, p. 217 and continuation page.",
+  "sourceUrl": "",
+  "prepTime": null,
+  "cookTime": null,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "cherry tomatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "red onions",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "olive oil (plus extra for roasting and aubergines)",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "dried chilli flakes",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "lemon",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "small new potatoes",
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "name": "aubergines",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "coconut oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spelt flour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "unsweetened almond milk",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "salad leaves (to serve)",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Heat the oven to 220°C (200°C fan) and set a griddle pan over high heat. Bring a kettle of water to the boil.",
+    "Halve the tomatoes and finely slice the onions. Spread on a baking tray with a little olive oil, chilli flakes, lemon zest, salt and pepper. Roast for 20 minutes.",
+    "Boil the new potatoes for 12–15 minutes until tender, then drain. While they cook, cut the aubergines into 5 mm rounds and griddle in batches until soft throughout and marked on both sides. Drizzle each batch with oil and season.",
+    "For the béchamel, melt the coconut oil in a saucepan and stir in the spelt flour. Cook for about 2 minutes, then gradually whisk in the almond milk until smooth and thick.",
+    "Heat 3 tbsp olive oil in a wide, heavy ovenproof pan. Add the drained potatoes and lightly flatten each with a masher. Let them become crisp and golden on the bottom, tossing occasionally and seasoning to taste.",
+    "Layer the roasted tomato and onion mixture over the potatoes, arrange the aubergines on top and cover with the béchamel. Grill for 5–10 minutes until the top is golden and bubbling. Serve with salad leaves dressed with lemon juice."
+  ],
+  "tags": [
+    "vegan",
+    "vegetarian",
+    "dairyfree",
+    "aubergine",
+    "potatoes",
+    "bake"
+  ]
+}
