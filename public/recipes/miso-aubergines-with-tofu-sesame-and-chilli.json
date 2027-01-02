@@ -1,0 +1,99 @@
+{
+  "id": "miso-aubergines-with-tofu-sesame-and-chilli",
+  "title": "Miso aubergines with tofu, sesame & chilli",
+  "description": "Roasted miso aubergines, firm tofu and spring greens with a chilli, lime and sesame dressing.",
+  "context": "Serve with white rice. The original has 10 minutes preparation and 45 minutes cooking.",
+  "notes": [
+    "The printed ingredient list gives 2 tbsp sesame oil for roasting and 2 tbsp for the dressing; the method also calls for 1 tbsp to coat the greens. This version counts that tablespoon as additional (5 tbsp in total).",
+    "The amount of rice is not specified on the photographed page. The cited rice instructions are on p. 17, which was not supplied."
+  ],
+  "sourceReference": "Rukmini Iyer, The Green Roasting Tin, p. 66.",
+  "sourceUrl": "",
+  "prepTime": 10,
+  "cookTime": 45,
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "aubergines",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "firm organic tofu",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "miso paste",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fresh ginger",
+      "amount": 4.5,
+      "unit": "cm"
+    },
+    {
+      "name": "garlic cloves",
+      "amount": 4,
+      "unit": "whole"
+    },
+    {
+      "name": "spring greens",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "red chilli",
+      "amount": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "limes",
+      "amount": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions",
+      "amount": 3,
+      "unit": "whole"
+    },
+    {
+      "name": "sesame seeds",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "white rice",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    "Heat the oven to 200°C (180°C fan). Halve the aubergines lengthways, score the cut flesh deeply in a lattice pattern and place them in a roasting tin with the tofu, cut into 1.5 cm slices.",
+    "Combine the miso, 2 tbsp sesame oil, 2.5 cm grated ginger and 2 crushed garlic cloves. Coat the aubergines and tofu, then roast for 25 minutes.",
+    "Thickly slice the spring greens and massage with 1 tbsp sesame oil. Add to the tin and roast for another 20 minutes. Cook the rice separately according to the packet.",
+    "For the dressing, mix the chopped chilli with the remaining 2 cm grated ginger and 2 grated garlic cloves. Add zest from 1 lime, juice from both limes, soy sauce, the final 2 tbsp sesame oil and thinly sliced spring onions.",
+    "Spoon the dressing over the hot roasted vegetables and tofu. Sprinkle with sesame seeds and serve with the rice."
+  ],
+  "tags": [
+    "vegan",
+    "vegetarian",
+    "dairyfree",
+    "aubergine",
+    "tofu",
+    "traybake",
+    "rice",
+    "miso"
+  ]
+}
